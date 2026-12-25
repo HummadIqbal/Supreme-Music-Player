@@ -148,9 +148,7 @@ Add your actual project screenshots here.
 
 ## 🌐 Live Demo
 
-**Coming Soon!**
-
-Add your GitHub Pages deployment link here once the project is hosted.
+link:-https://hummadiqbal.github.io/Supreme-Music-Player/
 
 ---
 
