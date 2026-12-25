@@ -118,19 +118,6 @@ While developing this project, I worked on:
 - Handling arrays and track indexes.
 - Styling interactive components using CSS.
 - Organizing frontend project files.
-
----
-
-## 📸 Screenshots
-
-Add your actual project screenshots here.
-
-```markdown
-![Supreme Music Player](screenshots/homepage.png)
-```
-
----
-
 ## 🔮 Future Improvements
 
 - [ ] Fully responsive interface.
